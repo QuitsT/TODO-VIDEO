@@ -26,6 +26,27 @@ Todo Video es una app Android hecha por QuitsT: un descargador universal (estilo
 
 ¿Primera vez usando Todo Video? Lee el tutorial paso a paso: [TUTORIAL.md](TUTORIAL.md) — instalar, descargar un video, navegar sin anuncios, Mixes y playlists, reproducir y apoyar el proyecto.
 
+## Novedades
+
+### v2.20 — Videos de Facebook e Instagram ya con audio
+
+- Los videos de Facebook (y de Instagram) que salían mudos ya suenan: la app ya no descarta los videos progresivos MP4 con audio y te muestra "Video MP4 HD (con audio)" y "Video MP4 SD (con audio)".
+- La app ya nunca elige sola un video sin audio: si no hay video con audio, no preselecciona nada y eliges tú a mano.
+- Seguro final: antes de guardar, se revisa que el archivo traiga pista de audio; si sale mudo, se reintenta una vez, y si sigue mudo la descarga falla con mensaje claro en vez de guardarse sin sonido.
+
+### v2.19 — Home nuevo estilo SnapTube
+
+- Home blanco con amarillo y banner "⬇ DESCARGAR DESDE TODOS LOS SITIOS".
+- Buscador arriba en el Home: "Buscar o pegar un link".
+- Pestañas Para ti / Música / Tendencia / Canales.
+- Iconos de sitios (YouTube, Facebook, Instagram, TikTok, X, WhatsApp, Spotify, Dailymotion) que abren el navegador integrado sin anuncios.
+- Sección Tendencia con tus videos reales (historial y descargas).
+- Barra inferior nueva: Home / Descargas / Mis archivos / Yo.
+
+### v2.14 — Primera publicación
+
+- App firmada, Acerca de con "Todo Video © 2026 QuitsT" y aviso de uso personal, botón ☕ Apoyar con PayPal, descargas en segundo plano, Mixes de 10 en 10 y reproductor propio.
+
 ## Uso personal y derechos
 
 - Descarga solo contenido tuyo o que tengas derecho a guardar para uso personal.
